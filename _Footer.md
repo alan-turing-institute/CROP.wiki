@@ -1,0 +1,1 @@
+Next - view how to access tables in pgadmin
